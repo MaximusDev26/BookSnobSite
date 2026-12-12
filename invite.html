@@ -1,0 +1,22 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>You're invited to Book Snob</title>
+<meta name="robots" content="noindex">
+<style>body{max-width:560px;margin:60px auto;padding:0 20px;font:18px/1.6 Georgia,serif;color:#2a2118;background:#f6f1e6}
+h1{font-style:italic;font-weight:400;font-size:40px;margin-bottom:4px}a{color:#8c3829}
+.code{font:600 28px/1.2 ui-monospace,Menlo,monospace;letter-spacing:.12em;background:#fff;border:1px solid #d9ccb4;border-radius:12px;padding:14px 18px;display:inline-block;margin:6px 0 18px}
+.btn{display:inline-block;background:#8c3829;color:#f6f1e6;text-decoration:none;padding:14px 26px;border-radius:999px;font:600 17px -apple-system,Helvetica,sans-serif}
+.note{font-size:15px;color:#6b5d4d}
+@media(prefers-color-scheme:dark){body{background:#1d1612;color:#ece1c8}a{color:#e08c75}.code{background:#2a211b;border-color:#4a3c30}.note{color:#b3a48c}}</style></head>
+<body><h1>You're invited</h1>
+<p>A friend wants to read with you on Book Snob. See what each other is reading, and compare your top books.</p>
+<p><a class="btn" id="open" href="booksnob://invite">Open in Book Snob</a></p>
+<p class="note">Or open Book Snob, go to Friends, tap "Have a code?", and type:</p>
+<div class="code" id="code">&nbsp;</div>
+<p class="note">Don't have the app yet? Book Snob is in testing. Ask your friend to send you a TestFlight invite. Invites last 14 days.</p>
+<p class="note"><a href="./">Book Snob</a> &middot; <a href="privacy.html">Privacy Policy</a> &middot; A Maximus Development LLC app</p>
+<script>
+var c=(new URLSearchParams(location.search).get("c")||"").toLowerCase().replace(/[^a-z0-9]/g,"").slice(0,20);
+document.getElementById("code").textContent=c||"(no code in this link)";
+if(c){document.getElementById("open").href="booksnob://invite?c="+c;}
+</script>
+</body></html>
